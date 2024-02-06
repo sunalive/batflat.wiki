@@ -1,4 +1,4 @@
-Toggle nav [![batflat logo](https://batflat.org/themes/admin/img/logo.svg) **bat**flat](https://batflat.org)
+**bat**flat](https://batflat.org)
 
 EN FR PL RU EN
 
@@ -1289,19 +1289,3 @@ Languages
 ---------
 
 All language files are located in the `lang` directories inside the modules and under the `inc/lang` path. In this last path there are folders corresponding to the language names in the following format: `en_english`. The first part is the abbreviation of the language and the second is the full name. Within the directory is the `general.ini` file, which contains general language variables for the system. After creating a new language folder, Batflat automatically detects the added language and allows it to be selected in the admin panel. Note that the procedure for creating a new language should be repeated for each module.
-
-Flatdoc.run({ fetcher: Flatdoc.github('sruupl/batflat', 'docs/en.md') });
-
-*   ![php logo](https://batflat.org/themes/default/img/php-logo.png)
-*   ![sqlite logo](https://batflat.org/themes/default/img/sqlite-logo.png)
-*   ![jquery logo](https://batflat.org/themes/default/img/jquery-logo.png)
-*   ![bootstrap logo](https://batflat.org/themes/default/img/bootstrap-logo.png)
-*   ![html5 logo](https://batflat.org/themes/default/img/html-logo.png)
-*   ![css3 logo](https://batflat.org/themes/default/img/css-logo.png)
-
-*   [License](/license)
-*   [Privacy Policy](/privacy-policy)
-
-Made with ♥ by [Sruu](http://sruu.pl).
-
-(function(i,s,o,g,r,a,m){i\['GoogleAnalyticsObject'\]=r;i\[r\]=i\[r\]||function(){ (i\[r\].q=i\[r\].q||\[\]).push(arguments)},i\[r\].l=1\*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)\[0\];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,'script','https://www.google-analytics.com/analytics.js','ga'); ga('create', 'UA-10134162-6', 'auto'); ga('send', 'pageview');
