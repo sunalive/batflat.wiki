@@ -1,4 +1,4 @@
-**bat**flat](https://batflat.org)
+[BatFlat](https://batflat.org)
 
 *   *   [General](#general)
         *   [Requirements](#general-requirements)
