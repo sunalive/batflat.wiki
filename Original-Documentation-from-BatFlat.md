@@ -1,11 +1,5 @@
 **bat**flat](https://batflat.org)
 
-*   [Home](https://batflat.org)
-*   [Download](https://github.com/sruupl/batflat/archive/master.zip)
-*   [Demo](https://demo.batflat.org)
-*   [Docs](https://batflat.org/docs)
-*   [Blog](https://batflat.org/blog)
-
 *   *   [General](#general)
         *   [Requirements](#general-requirements)
         *   [Installation](#general-installation)
