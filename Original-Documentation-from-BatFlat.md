@@ -1,7 +1,5 @@
 **bat**flat](https://batflat.org)
 
-EN FR PL RU EN
-
 *   [Home](https://batflat.org)
 *   [Download](https://github.com/sruupl/batflat/archive/master.zip)
 *   [Demo](https://demo.batflat.org)
